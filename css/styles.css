@@ -11325,7 +11325,7 @@ body {
   padding: 5rem 0;
 }
 /* Other games (itch.io grid) */
-.other-games-section[hidden] {
+.other-games-block[hidden] {
   display: none;
 }
 .other-games-inner {
