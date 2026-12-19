@@ -11325,17 +11325,12 @@ body {
   padding: 5rem 0;
 }
 /* Other games (itch.io grid) */
-.other-games-section {
-  background: #000;
-  padding: 4rem 0 2rem;
-  text-align: center;
+.other-games-section[hidden] {
+  display: none;
 }
-.other-games-heading {
-  color: rgba(255, 255, 255, 0.5);
-  font-size: 0.9rem;
-  letter-spacing: 0.25rem;
-  text-transform: uppercase;
-  margin-bottom: 2rem;
+.other-games-inner {
+  background: #000;
+  padding: 3rem 0;
 }
 .other-games-grid {
   display: grid;
