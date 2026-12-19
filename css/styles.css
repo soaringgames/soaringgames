@@ -11324,3 +11324,58 @@ body {
 .footer {
   padding: 5rem 0;
 }
+/* Other games (itch.io grid) */
+.other-games-section {
+  background: #000;
+  padding: 4rem 0 2rem;
+  text-align: center;
+}
+.other-games-heading {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.9rem;
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+  margin-bottom: 2rem;
+}
+.other-games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1.5rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.other-game {
+  color: rgba(255, 255, 255, 0.5);
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+.other-game-thumb {
+  aspect-ratio: 315 / 250;
+  background: #111;
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+.other-game-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.8;
+  transition: opacity 0.2s, transform 0.2s;
+}
+.other-game:hover {
+  color: #fff;
+}
+.other-game:hover .other-game-thumb img {
+  opacity: 1;
+  transform: scale(1.03);
+}
+.other-games-more {
+  display: inline-block;
+  margin-top: 2rem;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.8rem;
+  text-decoration: none;
+}
+.other-games-more:hover {
+  color: #fff;
+}
